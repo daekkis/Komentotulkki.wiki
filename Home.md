@@ -26,14 +26,18 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 
 | Symboli | Suomi | Englanti | Käyttötarkoitus |
 |---|---|---|---|
-&#124; | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle
-`>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
-`<` | tiedoston luku | read | Komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
+&#124; | Putki(tus) | Pipe(line) | komennon tulosten ohjaaminen seuraavalle komennolle
+`>` | uudelleen ohjaus | redirect | komennon tulosten ohjaaminen tiedostoon
+`<` | tiedoston luku | read | komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
 `.` | nykyinen hakemisto | current directory | viitataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1` -tiedostojen ajaamiseen, esim. `.\Activate.ps1` 
-`..`| isäntähakemisto | parent dicectory | Käytetään siirryttäessä ylemmän tason hakemistoon `cd..`
+`..`| isäntähakemisto | parent dicectory | käytetään siirryttäessä ylemmän tason hakemistoon `cd..`
 `~` | kotihakemisto | home directory | Windows: Käyttäjien profiilipolku, Linux käyttäjän Home-kansio
-`$` | dollari | dollar | Muuttujan tunniste, -esim `$FileName`
-`&` | et-merkki | and sign | Ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
+`$` | dollari | dollar | muuttujan tunniste, -esim `$FileName`
+`&` | et-merkki | and sign | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
+`/` | kauttaviiva | slash | Hakemistoerotin Linux tai html-ohjelmointi, DOS-komentojen valitsimet
+`\` | kenoviiva | backslash | Hakemistoerotin Windows 
+
+> 🎗️ Graafisessa käyttöliittymässä hakemistoja (directory) kutsutaan kansioiksi (folder). Ohjelmien dokumentaatiossa pitäisi käyttää kansio-termiä vain käyttöliittymästä puhuttaessa ja hakemisto-termiä muualla.
 
 Tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy https://github.com/MikaVainio/Powershell/wiki
 
