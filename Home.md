@@ -26,7 +26,7 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 
 | Symboli | Suomi | Englanti | Käyttötarkoitus |
 |---|---|---|---|
-&#124; | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle
+`&#124;` | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle
 `>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
 `<` | tiedoston luku | read | Komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
 `.` | nykyinen hakemisto | current directory | viitataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1` -tiedostojen ajaamiseen, esim. `.\Activate.ps1` 
