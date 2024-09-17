@@ -28,5 +28,6 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 |---|---|---|---|
 ` | ` | Putki(tus) | Pipe(line)
 `>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
+
 tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy https://github.com/MikaVainio/Powershell/wiki
 
