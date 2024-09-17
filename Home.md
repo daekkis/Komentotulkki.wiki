@@ -28,12 +28,12 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 |---|---|---|---|
 &#124; | Putki(tus) | Pipe(line) | Komennon tulosten ohjaaminen seuraavalle komennolle
 `>` | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
-< | tiedoston luku | read | Komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
-. | nykyinen hakemisto | current directory | viitataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1` -tiedostojen ajaamiseen, esim. `.\Activate.ps1` 
-..| isäntähakemisto | parent dicectory | Käytetään siirryttäessä ylemmän tason hakemistoon `cd..`
-~ | kotihakemisto | home directory | Windows: Käyttäjien profiilipolku, Linux käyttäjän Home-kansio
-$ | dollari | dollar | Muuttujan tunniste, -esim `$FileName`
-& | et-merkki | and sign | Ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
+`<` | tiedoston luku | read | Komennon syötteen lukeminen tiedostosta (ei toimi kaikkien komentojen yhteydessä)
+`.` | nykyinen hakemisto | current directory | viitataan siihen hakemistoon, jossa ollaan. Tarvitaan esim. `.ps1` -tiedostojen ajaamiseen, esim. `.\Activate.ps1` 
+`..`| isäntähakemisto | parent dicectory | Käytetään siirryttäessä ylemmän tason hakemistoon `cd..`
+`~` | kotihakemisto | home directory | Windows: Käyttäjien profiilipolku, Linux käyttäjän Home-kansio
+`$` | dollari | dollar | Muuttujan tunniste, -esim `$FileName`
+`&` | et-merkki | and sign | Ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
 
 Tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy https://github.com/MikaVainio/Powershell/wiki
 
