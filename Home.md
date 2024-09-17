@@ -18,3 +18,15 @@ del | Remove-Item | rm | Poistaa tiedoston, esim. `del requirements.txt`
 
 > ⚠️ Samasta PowerShell komentosovelmasta (Commandlet) saattaa olla useita aliaksia. 
 Esimerkiksi Remove-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen on tehty aliakset sekä tiedoston että hakemiston poistamista varten. Alkuperäisessä DOS-käyttöjärjestelmässä tarvittiin erilliset komennot tiedoston ja kansion poistamiseen.
+
+> 💡 PowerShell mahdollistaa myös CDM-komentojen ja ohjelmien suorittamisen `&`-merkin avulla, esim. `&Excel&` tai `&Excel.exe` käynnistää Excel-sovelluksen.
+
+## Ohjausmerkit
+Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohjausmerkkejä. Ne ilmenevät seuraavasta taulukosta
+
+| Symboli | Suomi | Englanti | Käyttötarkoitus |
+|---|---|---|---|
+` | ` | Putki(tus) | Pipe(line)
+> | uudelleen ohjaus | redirect | Komennon tulosten ohjaaminen tiedostoon
+tarkempia ohjeita PowerShell-skriptien kirjoittamisesta löytyy https://github.com/MikaVainio/Powershell/wiki
+
